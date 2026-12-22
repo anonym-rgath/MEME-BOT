@@ -6,3 +6,6 @@ data/
 venv/
 *.egg-info/
 .DS_Store
+
+# Local Claude Code settings: approved commands may contain secrets
+**/.claude/settings.local.json
