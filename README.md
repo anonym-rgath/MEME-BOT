@@ -92,5 +92,5 @@ src/memebot/
   renderer/   images.py · videos.py
   faceswap/   provider.py        textremove/ provider.py
   faces/      library.py         giphy/      client.py
-docs/superpowers/{specs,plans}   scripts/{start,stop,logs,redeploy}.sh
+scripts/{start,stop,logs,redeploy}.sh
 ```

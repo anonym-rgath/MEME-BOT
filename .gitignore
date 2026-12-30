@@ -9,3 +9,7 @@ venv/
 
 # Local Claude Code settings: approved commands may contain secrets
 **/.claude/settings.local.json
+
+# Plans and specs stay local, this repository is public
+docs/superpowers/
+docs/archive/superpowers/
